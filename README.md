@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OpenTurbo
+
+A TurboTax-style tax preparation web app. File your taxes with a simple step-by-step interview, income entry, deductions, credits, and a full review with refund/owe calculation.
+
+## Features
+
+- **Landing page** — Hero, “Get started”, and product options (file yourself, free simple returns, security)
+- **Multi-step filing flow** — Welcome → Personal info → Filing status → Income (W-2, 1099, other) → Deductions → Credits → Review → Complete
+- **Federal tax calculation** — 2024 tax year: brackets, standard/itemized deduction, credits, withholding vs. refund/owe
+- **UI** — TurboTax-inspired blues and layout, progress steps, clear CTAs
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- Client-side state via React Context for the interview flow
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Click **Get started** or **Start my taxes** to go through the flow.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Disclaimer
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+OpenTurbo is for **demonstration only**. Tax calculations are simplified and may not match the IRS exactly. Do not use for actual tax filing. Use approved software or a tax professional for real returns.
 
-## Learn More
+## Not Affiliated With
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+OpenTurbo is not affiliated with Intuit, TurboTax, or the IRS.

@@ -1,26 +1,46 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f9fc;
+  --foreground: #0f2c50;
+  --primary: #01527b;
+  --primary-hover: #013d5c;
+  --primary-light: #eff8fd;
+  --accent: #286bc8;
+  --muted: #76848e;
+  --border: #d1d9e0;
+  --card: #ffffff;
+  --success: #0d7d4d;
+  --refund: #0d7d4d;
+  --owed: #c41e3a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), "Segoe UI", system-ui, sans-serif;
+}
+
+/* TurboTax-style buttons */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-[var(--primary)] px-6 py-3 font-semibold text-white transition-colors hover:bg-[var(--primary-hover)];
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border-2 border-[var(--primary)] bg-transparent px-6 py-3 font-semibold text-[var(--primary)] transition-colors hover:bg-[var(--primary-light)];
+}
+.input-field {
+  @apply w-full rounded-lg border border-[var(--border)] bg-white px-4 py-2.5 text-[var(--foreground)] placeholder:text-[var(--muted)] focus:border-[var(--primary)] focus:outline-none focus:ring-1 focus:ring-[var(--primary)];
 }
